@@ -1,61 +1,93 @@
-[gd_scene format=3 uid="uid://efvs3dwtgqgt"]
+[gd_scene format=4 uid="uid://efvs3dwtgqgt"]
 
 [ext_resource type="PackedScene" uid="uid://dvb36hfqxqcee" path="res://entities/player.tscn" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://b47q31mu8t10n" path="res://assets/seasonal_tilesets/grassland/Terrain (16 x 16).png" id="2_yqjtg"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
-size = Vector2(51.75, 14.5)
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qsoyl"]
+texture = ExtResource("2_yqjtg")
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:3/0 = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:3/0 = 0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:3/0 = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:3/0 = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:3/0 = 0
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:4/0 = 0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:6/0 = 0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:8/0 = 0
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qly61"]
-size = Vector2(31.75, 9.25)
+[sub_resource type="TileSet" id="TileSet_qly61"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_qsoyl")
 
 [node name="Game" type="Node2D" unique_id=1171887760]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1931076239]
-position = Vector2(37, 598)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=578626111]
-position = Vector2(-11, -552)
-shape = SubResource("RectangleShape2D_yqjtg")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=403959356]
-position = Vector2(35, -493)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=744584415]
-position = Vector2(71, -524)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1826086580]
-position = Vector2(110, -561)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=1755069349]
-position = Vector2(141, -499)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=1513063609]
-position = Vector2(176, -508)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=300767986]
-position = Vector2(210, -516)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D" unique_id=1693509463]
-position = Vector2(244, -522)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D" unique_id=199857201]
-position = Vector2(275, -508)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D" unique_id=1214685858]
-position = Vector2(316, -467)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D" unique_id=402981385]
-position = Vector2(351, -477)
-shape = SubResource("RectangleShape2D_qly61")
-
-[node name="CharacterBody2D" parent="." unique_id=1960039190 instance=ExtResource("1_uwrxv")]
+[node name="Player" parent="." unique_id=1960039190 instance=ExtResource("1_uwrxv")]
 position = Vector2(13, 24)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=69312647]
+tile_map_data = PackedByteArray("AAAAAAsAAAADAAEAAAABAAsAAAAEAAEAAAACAAsAAAAEAAEAAAADAAsAAAAEAAEAAAAEAAsAAAAEAAEAAAAFAAsAAAAEAAEAAAAGAAsAAAAEAAEAAAAHAAsAAAACAAMAAAAAAAwAAAADAAIAAAAHAAwAAAAEAAQAAAABAAwAAAAEAAIAAAACAAwAAAAEAAIAAAADAAwAAAAEAAIAAAAEAAwAAAAEAAIAAAAFAAwAAAAEAAIAAAAGAAwAAAAEAAIAAAAIAAsAAAADAAMAAAAIAAwAAAADAAQAAAAIAAkAAAADAAEAAAAIAAoAAAADAAIAAAAJAAkAAAAEAAEAAAALAAkAAAAEAAEAAAAKAAkAAAAEAAEAAAALAAoAAAAFAAIAAAALAAsAAAAFAAMAAAALAAwAAAAEAAMAAAAJAAoAAAAEAAIAAAAJAAsAAAAEAAIAAAAJAAwAAAAEAAIAAAAKAAwAAAAEAAIAAAAKAAsAAAAEAAIAAAAKAAoAAAAEAAIAAAAMAAkAAAAPAAMAAAANAAkAAAAPAAMAAAAOAAkAAAAPAAMAAAAPAAkAAAAPAAMAAAAQAAkAAAAPAAMAAAARAAkAAAAPAAMAAAAMAAsAAAAGAAMAAAANAAsAAAAGAAMAAAAMAAwAAAAEAAMAAAANAAwAAAAEAAMAAAAOAAwAAAAEAAMAAAAPAAwAAAAEAAMAAAAQAAwAAAAEAAMAAAARAAwAAAAEAAMAAAASAAwAAAAHAAQAAAAOAAsAAAAGAAMAAAAPAAsAAAAGAAMAAAAQAAsAAAAGAAMAAAARAAsAAAAGAAMAAAASAAsAAAAFAAUAAAASAAkAAAAHAAMAAAASAAoAAAALAAQAAAA=")
+tile_set = SubResource("TileSet_qly61")
