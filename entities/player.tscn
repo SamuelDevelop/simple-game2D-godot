@@ -124,9 +124,16 @@ script = ExtResource("1_merdl")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=3822534]
 sprite_frames = SubResource("SpriteFrames_i623q")
-animation = &"jump"
+animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.8499064
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1636457808]
+visible = false
 shape = SubResource("CapsuleShape2D_8cj0n")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1495329609]
+limit_left = 0
+limit_top = 0
+limit_right = 412
+limit_bottom = 200
+limit_smoothed = true
